@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الدورات — منصة المتدرب</title>
+  <meta name="description" content="تصفّح دورات منصة المتدرب في تقييم المصادر والتحقق من المعلومات، وابحث فيها وصفِّها حسب التصنيف والمستوى.">
+  <meta name="theme-color" content="#0F4C5C">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="المتدرب">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="الدورات — منصة المتدرب">
+  <meta property="og:description" content="تصفّح دورات منصة المتدرب في تقييم المصادر والتحقق من المعلومات، وابحث فيها وصفِّها حسب التصنيف والمستوى.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:site_name" content="منصة المتدرب">
+  <meta property="og:url" content="https://has-saad.github.io/radar/v3/courses.html">
+  <meta property="og:image" content="https://has-saad.github.io/radar/v3/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="منصة المتدرب: دورات تدريب مجانية للموظفين">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.className = "js";</script>
+  <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css?v=34">
+</head>
+<body>
+<!-- header:start courses -->
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="24" fill="#0F4C5C"/><rect x="20" y="62" width="14" height="18" rx="3" fill="#7FD1C7"/><rect x="40" y="48" width="14" height="32" rx="3" fill="#7FD1C7"/><rect x="60" y="32" width="14" height="48" rx="3" fill="#F4B942"/><path d="M22 20v20l16-10z" fill="#fff"/></svg><span>المتدرب<small>منصة تدريب مفتوحة للموظفين</small></span></a>
+    <form class="head-search" action="courses.html" method="get" role="search" aria-label="ابحث في الدورات"><label class="sr-only" for="hq">ماذا تريد أن تتعلم؟</label><input id="hq" name="q" type="search" placeholder="ماذا تريد أن تتعلم؟" autocomplete="off"><button type="submit" aria-label="ابحث">⌕</button></form>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span> القائمة</button>
+    <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيس">
+      <ul>
+        <li><a href="index.html">الرئيسة</a></li>
+        <li><a href="courses.html" aria-current="page">الدورات</a></li>
+        <li><a href="academies.html">الأكاديميات</a></li>
+        <li><a href="paths.html">المسارات</a></li>
+        <li><a href="review.html">المراجعة والمراجع</a></li>
+        <li><a href="faq.html">الأسئلة والملاحظات</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="progress-strip" role="region" aria-label="تقدّمك في المنصة">
+  <div class="wrap">
+    <span id="progress-text">تقدّمك في المنصة</span>
+    <div class="progress-bar" role="progressbar" aria-label="نسبة إنجاز الوحدات" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+    <span class="storage-note" id="storage-note" hidden></span>
+  </div>
+</div>
+<noscript><p class="noscript-bar">هذه المنصة تحتاج إلى تفعيل JavaScript لعرض الدورات والأنشطة والاختبارات وحفظ التقدّم. فعّله من إعدادات المتصفح ثم أعد تحميل الصفحة. صفحة <a href="review.html">المراجعة والمراجع</a> تعرض الخلاصة والمراجع دونه.</p></noscript>
+<!-- header:end -->
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="index.html">الرئيسة</a></li><li aria-current="page">الدورات</li></ol></nav>
+    <section aria-labelledby="page-title" class="catalog-head">
+      <div>
+        <h1 id="page-title">الدورات</h1>
+        <p class="lead" style="margin:0">دورات مجانية للتدريب على رأس العمل، مفتوحة دون تسجيل. صفِّ حسب الأكاديمية أو المستوى أو نوع المحتوى.</p>
+      </div>
+    </section>
+
+    <div class="catalog">
+      <aside class="facets" aria-label="تصفية الدورات">
+        <form id="filters" role="search" aria-label="تصفية الدورات">
+          <div class="facet-top"><h2>تصفية النتائج</h2><button type="reset" class="link-btn">امسح الكل</button></div>
+          <div class="field f-search">
+            <label for="q">ابحث في الدورات</label>
+            <input id="q" name="q" type="search" placeholder="مثال: إكسل، الإتيكيت، RADAR…" autocomplete="off">
+          </div>
+          <fieldset class="facet" id="f-provider"><legend>الأكاديمية</legend><div id="provider-list"></div></fieldset>
+          <fieldset class="facet"><legend>المستوى</legend><div id="lvl-list"></div></fieldset>
+          <fieldset class="facet"><legend>السعر</legend><div id="price-list"></div></fieldset>
+          <fieldset class="facet"><legend>نوع المحتوى</legend><div id="where-list"></div></fieldset>
+        </form>
+      </aside>
+
+      <section class="catalog-results" aria-label="نتائج الدورات">
+        <div class="results-bar">
+          <p class="results-line" id="results-line" role="status" aria-live="polite"></p>
+          <div class="sort"><label for="sort">ترتيب الدورات</label>
+            <select id="sort"><option value="level">حسب المستوى (المسار)</option><option value="az">أبجديًا (أ–ي)</option><option value="za">أبجديًا (ي–أ)</option><option value="provider">حسب الأكاديمية</option></select>
+          </div>
+        </div>
+        <div class="active-filters" id="active-filters"></div>
+        <div class="course-grid" id="course-list"><noscript><p>عرض الدورات يحتاج إلى تفعيل JavaScript في المتصفح.</p></noscript></div>
+        <div class="notice" style="margin-top:1.5rem"><span aria-hidden="true">ⓘ</span><p style="margin:0">كل الدورات تُدرس داخل المنصة دون تسجيل دخول: دروس فيديو مع نصها المكتوب، أو دروس تفاعلية بأنشطة، وتقييم لكل وحدة وتقييم نهائي.</p></div>
+      </section>
+    </div>
+  </div>
+</main>
+<!-- footer:start -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="f-brand">
+      <a class="brand on-dark" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="24" fill="#0F4C5C"/><rect x="20" y="62" width="14" height="18" rx="3" fill="#7FD1C7"/><rect x="40" y="48" width="14" height="32" rx="3" fill="#7FD1C7"/><rect x="60" y="32" width="14" height="48" rx="3" fill="#F4B942"/><path d="M22 20v20l16-10z" fill="#fff"/></svg><span>المتدرب<small>منصة تدريب مفتوحة للموظفين</small></span></a>
+      <p>دورات مجانية للتدريب على رأس العمل في المهارات الرقمية والإدارية والتحقق من المعلومات. تعمل دون تسجيل دخول، ويُحفظ تقدّمك في متصفحك فقط. نموذج تعليمي جامعي، وشهاداته غير معتمدة رسميًا.</p>
+      <dl>
+        <dt>إعداد</dt><dd>عدنان عبدالولي الغانمي<br>هاشم سعد البشري</dd>
+        <dt>إشراف</dt><dd>د. مرام خياط</dd>
+        <dt>المقرر</dt><dd>الإنترنت والتعليم (EDET-612)</dd>
+      </dl>
+    </div>
+    <nav class="footer-links" aria-label="روابط التذييل">
+      <a href="courses.html">كل الدورات</a>
+      <a href="academies.html">الأكاديميات</a>
+      <a href="paths.html">المسارات</a>
+      <a href="review.html#refs">المراجع</a>
+      <a href="faq.html">الأسئلة والملاحظات</a>
+      <a href="index.html#team">فريق المشروع</a>
+      <button type="button" class="link-btn footer-map" id="footer-sitemap"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" stroke="currentColor" stroke-width="1.8"/></svg> خريطة الموقع</button>
+      <button type="button" class="link-btn" id="reset-progress">أعد ضبط التقدّم</button>
+    </nav>
+  </div>
+</footer>
+<!-- footer:end -->
+<script defer src="assets/js/data.js?v=15"></script>
+<script defer src="assets/js/vcourses.js?v=4"></script>
+<script defer src="assets/js/catalog.js?v=5"></script>
+<script defer src="assets/js/app.js?v=14"></script>
+<script defer src="assets/js/ui.js?v=5"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  "use strict";
+  var R = window.Radar, D = R.data, ar = R.ar;
+  var ALL = D.all();
+  if (R.param("academy")) { R.__ac = R.param("academy"); }
+  var form = document.getElementById("filters"), q = document.getElementById("q"), sortSel = document.getElementById("sort");
+  function count(fn) { return ALL.filter(fn).length; }
+  function box(name, value, label, n, extra) {
+    return '<label class="facet-opt"><input type="checkbox" name="' + name + '" value="' + value + '"><span>' + label + '</span><small>' + ar(n) + "</small></label>" + (extra || "");
+  }
+  // الجهة، وتحت كل جهة قائمة دوراتها (كالشريط الجانبي في رواق)
+  document.getElementById("provider-list").innerHTML = Object.keys(D.ACADEMIES).map(function (k) {
+    var list = ALL.filter(function (c) { return c.academy === k; });
+    var sub = '<details class="pv-courses" open><summary>دورات ' + D.ACADEMIES[k].short + " (" + ar(list.length) + ")</summary><ul>" +
+      list.map(function (c) { return '<li><a href="course.html?id=' + c.id + '">' + c.title + "</a></li>"; }).join("") + "</ul></details>";
+    return '<div class="pv-group">' + box("provider", k, '<i class="dot" style="background:' + D.ACADEMIES[k].color + '"></i>' + D.ACADEMIES[k].name, list.length, sub) + "</div>";
+  }).join("");
+  document.getElementById("lvl-list").innerHTML = Object.keys(D.LEVELS).map(function (k) {
+    return box("lvl", k, D.LEVELS[k].label, count(function (c) { return c.level === k; }));
+  }).join("");
+  document.getElementById("price-list").innerHTML = box("price", "free", "مجاني", ALL.length) + box("price", "paid", "مدفوع", 0);
+  document.getElementById("where-list").innerHTML = box("where", "video", "دورات فيديو + نص", count(function (c) { return c.kind === "video"; })) + box("where", "interactive", "دروس تفاعلية بأنشطة", count(function (c) { return c.kind !== "video"; }));
+
+  function checked(name) { return [].map.call(form.querySelectorAll('input[name="' + name + '"]:checked'), function (i) { return i.value; }); }
+  function setChecked(name, vals) { vals.forEach(function (v) { var el = form.querySelector('input[name="' + name + '"][value="' + v + '"]'); if (el) el.checked = true; }); }
+  ["provider", "lvl"].forEach(function (n) { var v = R.param(n); if (v) setChecked(n, v.split(",")); });
+  if (R.param("academy")) setChecked("provider", R.param("academy").split(","));
+  if (R.param("q")) q.value = R.param("q");
+  var hq = document.getElementById("hq"); if (hq && R.param("q")) hq.value = R.param("q");
+
+  function norm(s) {
+    return String(s).toLowerCase().replace(/[ً-ْـ]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي");
+  }
+  function haystack(c) {
+    var parts = [c.title, c.short, c.description, D.ACADEMIES[c.academy].name, D.LEVELS[c.level].label].concat(c.objectives || [], c.outcomes || []);
+    if (c.units) c.units.forEach(function (u) { parts.push(u.title, u.intro || ""); (u.topics || []).forEach(function (t) { parts.push(t.title); }); });
+    if (c.syllabus) c.syllabus.forEach(function (s) { parts = parts.concat(s.items); });
+    return norm(parts.join(" "));
+  }
+  var labels = { provider: function (v) { return D.ACADEMIES[v].short; }, lvl: function (v) { return D.LEVELS[v].label; }, price: function (v) { return v === "free" ? "مجاني" : "مدفوع"; }, where: function (v) { return v === "video" ? "فيديو" : "تفاعلي"; } };
+
+  function render() {
+    var pv = checked("provider"), cats = [], lv = checked("lvl"), pr = checked("price"), wh = checked("where");
+    var terms = norm(q.value.trim()).split(/\s+/).filter(Boolean);
+    var list = ALL.filter(function (c) {
+      if (pv.length && pv.indexOf(c.academy) === -1) return false;
+      if (cats.length && cats.indexOf(c.category) === -1) return false;
+      if (lv.length && lv.indexOf(c.level) === -1) return false;
+      if (pr.length && pr.indexOf("free") === -1) return false;
+      if (wh.length && wh.indexOf(c.kind === "video" ? "video" : "interactive") === -1) return false;
+      var h = haystack(c);
+      return terms.every(function (t) { return h.indexOf(t) !== -1; });
+    });
+    var s = sortSel.value;
+    list.sort(function (a, b) {
+      if (s === "level") return D.LEVELS[a.level].order - D.LEVELS[b.level].order || a.title.localeCompare(b.title, "ar");
+      if (s === "provider") return D.ACADEMIES[a.academy].name.localeCompare(D.ACADEMIES[b.academy].name, "ar") || a.title.localeCompare(b.title, "ar");
+      var r = a.title.localeCompare(b.title, "ar"); return s === "za" ? -r : r;
+    });
+    document.getElementById("course-list").innerHTML = list.length ? list.map(function (c) { return R.courseCard(c, { headingLevel: 2 }); }).join("")
+      : '<div class="empty-state"><p><strong>لا توجد دورات تطابق التصفية.</strong></p><p style="margin:0">جرّب كلمات أخرى أو <button type="button" class="link-btn" id="clear-inline">امسح التصفية</button>.</p></div>';
+    document.getElementById("results-line").innerHTML = "تم العثور على <b>" + ar(list.length) + "</b> دورة من أصل " + ar(ALL.length);
+    // وسوم التصفية النشطة
+    var chips = [];
+    ["provider", "lvl", "price", "where"].forEach(function (n) { checked(n).forEach(function (v) { chips.push('<button type="button" class="af" data-n="' + n + '" data-v="' + v + '">' + labels[n](v) + ' <span aria-hidden="true">×</span><span class="sr-only">إزالة</span></button>'); }); });
+    if (q.value.trim()) chips.unshift('<button type="button" class="af" data-n="q">«' + R.esc(q.value.trim()) + '» <span aria-hidden="true">×</span><span class="sr-only">إزالة</span></button>');
+    document.getElementById("active-filters").innerHTML = chips.join("");
+    var clr = document.getElementById("clear-inline");
+    if (clr) clr.addEventListener("click", function () { form.reset(); render(); q.focus(); });
+    var params = [];
+    if (q.value.trim()) params.push("q=" + encodeURIComponent(q.value.trim()));
+    if (pv.length) params.push("provider=" + pv.join(","));
+        if (lv.length) params.push("lvl=" + lv.join(","));
+    try { history.replaceState(null, "", params.length ? "?" + params.join("&") : location.pathname); } catch (e) { /* تجاهل */ }
+  }
+  document.getElementById("active-filters").addEventListener("click", function (e) {
+    var b = e.target.closest(".af"); if (!b) return;
+    if (b.dataset.n === "q") q.value = "";
+    else { var el = form.querySelector('input[name="' + b.dataset.n + '"][value="' + b.dataset.v + '"]'); if (el) el.checked = false; }
+    render();
+  });
+  q.addEventListener("input", render);
+  sortSel.addEventListener("change", render);
+  form.addEventListener("change", render);
+  form.addEventListener("submit", function (e) { e.preventDefault(); render(); });
+  form.addEventListener("reset", function () { setTimeout(render, 0); });
+  render();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "name": "المتدرب — منصة تدريب مفتوحة للموظفين",
+ "short_name": "المتدرب",
+ "description": "دورات تدريب مجانية للموظفين في إكسل والمهارات الإدارية والتحقق من المعلومات، دون تسجيل.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F2F5F7",
+ "theme_color": "#0F4C5C",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
