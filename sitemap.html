@@ -99,9 +99,9 @@
 <!-- footer:end -->
 <script defer src="assets/js/data.js?v=15"></script>
 <script defer src="assets/js/vcourses.js?v=4"></script>
-<script defer src="assets/js/catalog.js?v=5"></script>
+<script defer src="assets/js/catalog.js?v=6"></script>
 <script defer src="assets/js/app.js?v=14"></script>
-<script defer src="assets/js/ui.js?v=5"></script>
+<script defer src="assets/js/ui.js?v=6"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function kids(list) { return '<div class="st-kids">' + list.join("") + "</div>"; }
   function kid(href, t, cls) { return '<a class="st-kid ' + (cls || "") + '" href="' + href + '">' + t + "</a>"; }
   var branches = [
-    ['courses.html', 'الدورات', '٩ دورات · تصفية', kids([kid("course.html?id=excel-1", "صفحة الدورة"), kid("learn.html?c=excel-1&u=1&t=2", "درس فيديو + Script"), kid("learn.html?c=excel-1&u=1&t=quiz", "تقييم الوحدة"), kid("learn.html?c=excel-1&u=99&t=quiz", "التقييم النهائي"), kid("lesson.html?course=radar-basics&unit=1", "درس تفاعلي (رادار)")])],
+    ['courses.html', 'الدورات', '٩ دورات · تصفية', kids([kid("course.html?id=excel-1", "صفحة الدورة"), kid("learn.html?c=excel-1&u=1&t=2", "درس فيديو + ملاحظات"), kid("learn.html?c=excel-1&u=1&t=quiz", "تقييم الوحدة"), kid("learn.html?c=excel-1&u=99&t=quiz", "التقييم النهائي"), kid("lesson.html?course=radar-basics&unit=1", "درس تفاعلي (رادار)")])],
     ['academies.html', 'الأكاديميات', '٣ أكاديميات', kids(Object.keys(D.ACADEMIES).map(function (k) { return kid("academies.html#" + k, D.ACADEMIES[k].short, "c-" + k); }))],
     ['paths.html', 'المسارات', '٣ مسارات', kids(D.PATHS.map(function (p) { return kid("paths.html#" + p.id, p.title.split(":")[0], "c-" + p.academy); }))],
     ['review.html', 'المراجعة والمراجع', 'خلاصة + أداة + مراجع', kids([kid("review.html#refs", "المراجع العلمية")])],

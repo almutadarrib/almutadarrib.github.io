@@ -225,7 +225,7 @@
         '<p class="muted-note">ملاحظات من إعداد فريق المتدرب تساعدك أثناء المشاهدة، وليست تفريغًا لكلام المحاضر.</p>'
       : t.scenes.map(function (s) { return "<h4>" + esc(s.h) + "</h4><p>" + esc(s.t) + "</p>"; }).join("");
     return '<div class="script-wrap">' +
-      '<button type="button" class="script-btn" aria-expanded="false" aria-controls="script-panel">' + ICON.notebook + "<span>Script</span><small>" + (emb ? "ملاحظات الدرس" : "النص المكتوب للفيديو") + "</small></button>" +
+      '<button type="button" class="script-btn" aria-expanded="false" aria-controls="script-panel">' + ICON.notebook + "<span>" + (emb ? "ملاحظات الدرس" : "Script") + "</span><small>" + (emb ? "أهم النقاط مكتوبة" : "النص المكتوب للفيديو") + "</small></button>" +
       '<section class="script-panel" id="script-panel" hidden aria-label="' + (emb ? "ملاحظات الدرس" : "النص المكتوب للفيديو") + '">' +
         '<header><b>' + esc(t.title) + "</b><span>" + esc(c.title) + " · " + esc(u.title) + "</span></header>" +
         full +
@@ -238,6 +238,13 @@
     b.addEventListener("click", function () { var open = p.hidden; p.hidden = !open; b.setAttribute("aria-expanded", String(open)); if (open) p.scrollIntoView({ behavior: R.reducedMotion() ? "auto" : "smooth", block: "nearest" }); });
   };
 
+  /* ترتيب عشوائي لعرض الخيارات: قيمة كل خيار تبقى رقمه الأصلي، فالتصحيح لا يتغير */
+  function shuffledIdx(n) {
+    var a = []; for (var i = 0; i < n; i++) a.push(i);
+    for (var x = n - 1; x > 0; x--) { var y = Math.floor(Math.random() * (x + 1)); var t = a[x]; a[x] = a[y]; a[y] = t; }
+    return a;
+  }
+
   /* ---------- محرّك التقييم (دورات الفيديو) ---------- */
   R.quiz = function (root, c, u, onDone) {
     var qs = u.quiz, ratio = u.final ? (D.MASTERY_RATIO || 0.8) : (D.PASS_RATIO || 2 / 3), need = R.need(qs.length, ratio);
@@ -248,7 +255,7 @@
           (st.best !== undefined ? " أفضل نتيجة سابقة: " + ar(st.best) + " من " + ar(qs.length) + "." : "") + "</div>" +
         '<form class="vquiz" novalidate>' + qs.map(function (q, k) {
           return '<fieldset class="vq" data-k="' + k + '"><legend><b>' + ar(k + 1) + ".</b> " + esc(q.q) + "</legend>" +
-            q.a.map(function (a, j) { return '<label class="opt"><input type="radio" name="q' + k + '" value="' + j + '"><span>' + esc(a) + "</span></label>"; }).join("") +
+            shuffledIdx(q.a.length).map(function (j) { return '<label class="opt"><input type="radio" name="q' + k + '" value="' + j + '"><span>' + esc(q.a[j]) + "</span></label>"; }).join("") +
             '<p class="q-err" hidden>اختر إجابة لهذا السؤال.</p><div class="q-fb" hidden></div></fieldset>';
         }).join("") +
         '<div class="btn-row"><button type="submit" class="btn">' + (u.final ? "سلّم التقييم النهائي" : "سلّم تقييم الوحدة") + "</button></div></form>";
@@ -294,7 +301,7 @@
     root.innerHTML = '<p>' + esc(a.intro) + "</p>" + (a.file ? '<p><a class="btn ghost" href="' + a.file + '" download>' + ICON.read.replace("<svg", '<svg width="20" height="20"') + " تنزيل ملف التمرين (Excel)</a></p>" : "") + sheet() +
       '<form class="act-form" novalidate>' + a.tasks.map(function (t, k) {
         var body = t.type === "choice"
-          ? '<div class="act-opts">' + t.options.map(function (o, j) { return '<label class="opt"><input type="radio" name="t' + k + '" value="' + j + '"><span>' + esc(o) + "</span></label>"; }).join("") + "</div>"
+          ? '<div class="act-opts">' + shuffledIdx(t.options.length).map(function (j) { return '<label class="opt"><input type="radio" name="t' + k + '" value="' + j + '"><span>' + esc(t.options[j]) + "</span></label>"; }).join("") + "</div>"
           : '<input class="act-in" type="text" dir="ltr" name="t' + k + '" autocomplete="off" spellcheck="false" aria-label="إجابتك">';
         return '<fieldset class="vq act-q" data-k="' + k + '"><legend><b>' + ar(k + 1) + ".</b> " + esc(t.q) + "</legend>" + body + '<p class="q-err" hidden>أجب عن هذا البند أولًا.</p><div class="act-fb" hidden></div></fieldset>';
       }).join("") + '<div class="btn-row"><button type="submit" class="btn">تحقق من إجاباتي</button></div></form><div class="act-result" tabindex="-1"></div>';

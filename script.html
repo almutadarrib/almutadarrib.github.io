@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Script — منصة المتدرب</title>
-  <meta name="description" content="النص المكتوب لفيديو الدرس في منصة المتدرب، جاهز للطباعة.">
+  <title>ملاحظات الدرس — منصة المتدرب</title>
+  <meta name="description" content="ملاحظات درس الفيديو في منصة المتدرب، جاهزة للطباعة.">
   <meta name="theme-color" content="#0F4C5C">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -12,8 +12,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="المتدرب">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <meta property="og:title" content="Script — منصة المتدرب">
-  <meta property="og:description" content="النص المكتوب لفيديو الدرس في منصة المتدرب، جاهز للطباعة.">
+  <meta property="og:title" content="ملاحظات الدرس — منصة المتدرب">
+  <meta property="og:description" content="ملاحظات درس الفيديو في منصة المتدرب، جاهزة للطباعة.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ar_SA">
   <meta property="og:site_name" content="منصة المتدرب">
@@ -89,9 +89,9 @@
 <!-- footer:end -->
 <script defer src="assets/js/data.js?v=15"></script>
 <script defer src="assets/js/vcourses.js?v=4"></script>
-<script defer src="assets/js/catalog.js?v=5"></script>
+<script defer src="assets/js/catalog.js?v=6"></script>
 <script defer src="assets/js/app.js?v=14"></script>
-<script defer src="assets/js/ui.js?v=5"></script>
+<script defer src="assets/js/ui.js?v=6"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var root = document.getElementById("ps-root");
   if (!t) { root.innerHTML = "<p>لم نجد هذا السكربت.</p>"; return; }
   document.title = (t.yt ? "ملاحظات الدرس — " : "Script — ") + t.title + " — منصة المتدرب";
-  root.innerHTML = '<article class="script-panel" style="box-shadow:none;border:0"><header><b>Script — ' + esc(t.title) + "</b><span>" + esc(c.title) + " · " + esc(u.title) + " · منصة المتدرب</span></header>" +
+  root.innerHTML = '<article class="script-panel" style="box-shadow:none;border:0"><header><b>' + (t.yt ? "ملاحظات الدرس — " : "Script — ") + esc(t.title) + "</b><span>" + esc(c.title) + " · " + esc(u.title) + " · منصة المتدرب</span></header>" +
     (t.yt ? '<h4>ملاحظات الدرس</h4><ul class="check-list">' + t.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + '</ul><p class="muted-note">الفيديو: ' + c.source.name + " — " + c.source.instructor + ' (يوتيوب: youtu.be/' + t.yt + '). الملاحظات من إعداد فريق المتدرب وليست تفريغًا لكلام المحاضر.</p>'
       : t.scenes.map(function (s) { return "<h4>" + esc(s.h) + "</h4><p>" + esc(s.t) + "</p>"; }).join("")) +
     '<h4>أهم النقاط</h4><ul class="check-list">' + t.keypoints.map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("") + "</ul>" +
